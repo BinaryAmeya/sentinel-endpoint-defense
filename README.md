@@ -4,17 +4,29 @@
 
 \## Overview
 
-Sentinel is a policy-driven behavioral endpoint defense framework that
+Sentinel is a policy-driven endpoint defense framework that combines
 
-monitors system behavior, evaluates risk, and orchestrates defensive
+behavioral monitoring, cumulative risk scoring, and safe firewall
 
-responses such as firewall controls in a safe, auditable manner.
+orchestration to model how modern EDR systems operate.
 
 
 
-This project focuses on \*\*detection, reasoning, and response orchestration\*\*
+---
 
-rather than attempting to replace antivirus software.
+
+
+\## Design Principles
+
+\- Defense-in-depth
+
+\- Risk over time, not single events
+
+\- Separation of detection and enforcement
+
+\- Full auditability and rollback
+
+\- Explainable decisions
 
 
 
@@ -24,13 +36,13 @@ rather than attempting to replace antivirus software.
 
 \## Architecture
 
-\- Agent Layer: process, file, and network behavior monitoring
+\- Agent Layer: behavior collection
 
-\- Detection Engine: signal correlation and risk scoring
+\- Detection Engine: signal correlation and risk memory
 
 \- Policy Engine: security-as-code decisions
 
-\- Response Layer: safe firewall orchestration with audit logging
+\- Response Layer: safe, reversible enforcement
 
 
 
@@ -38,45 +50,13 @@ rather than attempting to replace antivirus software.
 
 
 
-\## Key Principles
+\## Why This Is Different
 
-\- Behavior-based detection
+This project focuses on \*decision quality\*, not malware removal.
 
-\- Risk scoring over binary decisions
+It demonstrates how professional endpoint systems reason about risk
 
-\- Separation of detection and enforcement
-
-\- Full auditability and rollback awareness
-
-
-
----
-
-
-
-\## What This Is NOT
-
-\- Not an antivirus
-
-\- Not malware removal
-
-\- Not kernel-level hooking
-
-\- Not exploit-based
-
-
-
----
-
-
-
-\## Why This Matters
-
-Modern endpoint security relies on orchestration and context-aware decisions.
-
-This framework mirrors how real EDR systems integrate detection and control
-
-planes safely.
+and apply controls responsibly.
 
 
 
@@ -86,9 +66,9 @@ planes safely.
 
 \## Disclaimer
 
-All monitoring and response actions are user-level and non-invasive.
+This project is defensive, non-invasive, and educational.
 
-Firewall actions are simulated for safety and educational purposes.
+No kernel modification or system bypass is performed.
 
 
 

@@ -1,8 +1,10 @@
 policy:
-  name: high_risk_network_control
-  condition:
-    risk_score: ">70"
+  name: high_risk_endpoint_control
+  version: 1.0
+  conditions:
+    risk_score: ">75"
   action:
     firewall: restrict_outbound
     duration_minutes: 15
     notify: true
+    auto_rollback: true
