@@ -1,0 +1,8 @@
+policy:
+  name: high_risk_network_control
+  condition:
+    risk_score: ">70"
+  action:
+    firewall: restrict_outbound
+    duration_minutes: 15
+    notify: true
