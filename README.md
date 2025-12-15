@@ -1,74 +1,66 @@
-\# Sentinel Endpoint Defense
+# Sentinel Endpoint Defense
 
+## Overview
+Sentinel Endpoint Defense is a **host-based security research project** focused on understanding how endpoint attacks manifest at the system level and how defensive controls can detect, analyze, and respond to them.
 
+This project is designed with **enterprise endpoint security principles**, not hobbyist scripts.
 
-\## Overview
+---
 
-Sentinel is a policy-driven endpoint defense framework that combines
+## Problem Statement
+Modern endpoint attacks do not rely on single indicators.
+They operate through:
+- Process abuse
+- Living-off-the-land techniques
+- Privilege misuse
+- Behavioral anomalies
 
-behavioral monitoring, cumulative risk scoring, and safe firewall
+Traditional antivirus tools often fail to detect these patterns.
 
-orchestration to model how modern EDR systems operate.
+---
 
+## Core Objectives
+- Simulate attacker-like endpoint behavior safely
+- Observe process, file, and execution patterns
+- Design defensive detection logic
+- Generate audit-friendly security telemetry
+
+---
+
+## High-Level Architecture
 
 
 ---
 
-
-
-\## Design Principles
-
-\- Defense-in-depth
-
-\- Risk over time, not single events
-
-\- Separation of detection and enforcement
-
-\- Full auditability and rollback
-
-\- Explainable decisions
-
-
+## Design Principles
+- No real exploitation
+- No malware deployment
+- No system damage
+- Defensive-only research
 
 ---
 
-
-
-\## Architecture
-
-\- Agent Layer: behavior collection
-
-\- Detection Engine: signal correlation and risk memory
-
-\- Policy Engine: security-as-code decisions
-
-\- Response Layer: safe, reversible enforcement
-
-
+## Intended Audience
+- Endpoint Security Engineers
+- SOC Analysts
+- Blue Team Researchers
+- Cybersecurity-focused CS students
 
 ---
 
-
-
-\## Why This Is Different
-
-This project focuses on \*decision quality\*, not malware removal.
-
-It demonstrates how professional endpoint systems reason about risk
-
-and apply controls responsibly.
-
-
+## What This Project Is NOT
+- Not malware
+- Not an exploit framework
+- Not a bypass toolkit
 
 ---
 
+## Limitations
+- Research-oriented
+- Local testing only
+- Illustrative detections
 
+---
 
-\## Disclaimer
-
-This project is defensive, non-invasive, and educational.
-
-No kernel modification or system bypass is performed.
-
-
-
+## License
+MIT License
